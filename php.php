@@ -27,8 +27,8 @@ $experiencia = $_POST["experiencia"];
 
 
 </p>
-<h2>Aguarde a entrevista!</h2>
-    
+<h2>Parabéns pela aplicação <?= $nome ?>! vimos que você é <?= $profissao ?> e deseja um salário de R$<?= $salario ?>. <br>Aguarde a entrevista!</h2>
+<a href="index.html" class="w3-button w3-yellow">Voltar para o formulário</a>
     
 </body>
 </html>
